@@ -1,3 +1,4 @@
+#include "address.hh"
 #include "debug.hh"
 #include "socket.hh"
 
@@ -12,7 +13,17 @@ namespace {
 void get_URL( const string& host, const string& path )
 {
   debug( "Function called: get_URL( \"{}\", \"{}\" )", host, path );
-  debug( "get_URL() function not yet implemented" );
+  TCPSocket socket;
+  socket.connect( Address { host, "http" } );
+
+  const string request = "GET " + path + " HTTP/1.1\r\n" + "Host: " + host + "\r\nConnection: close\r\n\r\n";
+  socket.write_all( request );
+
+  string buffer;
+  while ( not socket.eof() ) {
+    socket.read( buffer );
+    cout << buffer;
+  }
 }
 } // namespace
 
