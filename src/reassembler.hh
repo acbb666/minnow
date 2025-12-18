@@ -2,6 +2,10 @@
 
 #include "byte_stream.hh"
 
+#include <map>
+#include <string>
+#include <utility>
+
 class Reassembler
 {
 public:
@@ -43,4 +47,10 @@ public:
 
 private:
   ByteStream output_;
+  std::map<uint64_t, std::string> segments_ {};
+  bool eof_received_ { false };
+  uint64_t eof_index_ { 0 };
+
+  void store_segment( uint64_t index, std::string data );
+  void push_available();
 };
