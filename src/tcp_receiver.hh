@@ -4,6 +4,8 @@
 #include "tcp_receiver_message.hh"
 #include "tcp_sender_message.hh"
 
+#include <optional>
+
 class TCPReceiver
 {
 public:
@@ -27,4 +29,7 @@ public:
 
 private:
   Reassembler reassembler_;
+  std::optional<Wrap32> isn_ {};
+
+  uint64_t ackno_absolute() const;
 };
