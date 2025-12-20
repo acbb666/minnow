@@ -1,0 +1,9 @@
+DEBUG: Network interface has Ethernet address 02:00:00:34:f2:04 and IP address 50.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:b7:03:e4 and IP address 80.0.0.1
+DEBUG: adding route 50.0.0.0/8 => (direct) on interface 0
+DEBUG: adding route 80.0.0.0/8 => (direct) on interface 1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=ce:57:2a:10:8d:52 type=ARP payload: opcode=REQUEST, sender=ce:57:2a:10:8d:52/80.6.5.4, target=00:00:00:00:00:00/80.0.0.1
+DEBUG: dst=02:00:00:b7:03:e4 src=ce:57:2a:10:8d:52 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=80.6.5.4 dst=50.9.8.7 payload="\xa8\x0f\x00P\x00\x00\x00\x89\..."
+DEBUG: dst=02:00:00:34:f2:04 src=c6:2d:8e:5c:2f:33 type=ARP payload: opcode=REPLY, sender=c6:2d:8e:5c:2f:33/50.9.8.7, target=02:00:00:34:f2:04/50.0.0.1
+DEBUG: dst=02:00:00:34:f2:04 src=c6:2d:8e:5c:2f:33 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=50.9.8.7 dst=80.6.5.4 payload="\x00P\xa8\x0f\x00\x00\x00\x89\..."
+DEBUG: dst=02:00:00:b7:03:e4 src=ce:57:2a:10:8d:52 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=80.6.5.4 dst=50.9.8.7 payload="\xa8\x0f\x00P\x00\x00\x00\x8a\..."

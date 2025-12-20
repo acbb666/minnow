@@ -1,0 +1,4 @@
+DEBUG: Network interface has Ethernet address c6:2d:8e:5c:2f:33 and IP address 50.9.8.7
+DEBUG: minnow listening for incoming connection...
+DEBUG: Initiating physical tunnel to 127.0.0.1:9050.
+DEBUG: minnow new connection from 80.6.5.4:43023.
