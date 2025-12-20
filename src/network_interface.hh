@@ -6,6 +6,8 @@
 
 #include <memory>
 #include <queue>
+#include <unordered_map>
+#include <vector>
 
 // A "network interface" that connects IP (the internet layer, or network layer)
 // with Ethernet (the network access layer, or link layer).
@@ -82,4 +84,23 @@ private:
 
   // Datagrams that have been received
   std::queue<InternetDatagram> datagrams_received_ {};
+
+  // ARP Table: IP address -> {{Ethernet Address, TTL}}
+  struct ArpEntry
+  {
+    EthernetAddress eth_addr;
+    size_t ttl;
+  };
+  std::unordered_map<uint32_t, ArpEntry> arp_table_ {};
+
+  // Waiting Datagrams: IP address -> List of datagrams waiting for ARP resolution
+  std::unordered_map<uint32_t, std::vector<InternetDatagram>> waiting_datagrams_ {};
+
+  // Pending ARP Requests: IP address -> Time since last request (to prevent flooding)
+  std::unordered_map<uint32_t, size_t> pending_arp_requests_ {};
+
+  size_t current_time_ { 0 };
+
+  static constexpr size_t ARP_ENTRY_TTL = 30000;      // 30 seconds
+  static constexpr size_t ARP_REQUEST_TIMEOUT = 5000; // 5 seconds
 };
