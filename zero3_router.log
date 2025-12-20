@@ -1,0 +1,13 @@
+DEBUG: Network interface has Ethernet address 02:00:00:26:9c:3d and IP address 10.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:91:42:5b and IP address 10.0.0.1
+DEBUG: adding route 10.0.0.10/32 => (direct) on interface 0
+DEBUG: adding route 10.0.0.11/32 => (direct) on interface 1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=fe:15:b0:0d:7c:9a type=ARP payload: opcode=REQUEST, sender=fe:15:b0:0d:7c:9a/10.0.0.10, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=fe:15:b0:0d:7c:9a type=ARP payload: opcode=REQUEST, sender=fe:15:b0:0d:7c:9a/10.0.0.10, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=fe:15:b0:0d:7c:9a type=ARP payload: opcode=REQUEST, sender=fe:15:b0:0d:7c:9a/10.0.0.10, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=fe:15:b0:0d:7c:9a type=ARP payload: opcode=REQUEST, sender=fe:15:b0:0d:7c:9a/10.0.0.10, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=16:34:af:1e:71:4f type=ARP payload: opcode=REQUEST, sender=16:34:af:1e:71:4f/10.0.0.11, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=16:34:af:1e:71:4f type=ARP payload: opcode=REQUEST, sender=16:34:af:1e:71:4f/10.0.0.11, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=16:34:af:1e:71:4f type=ARP payload: opcode=REQUEST, sender=16:34:af:1e:71:4f/10.0.0.11, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=fe:15:b0:0d:7c:9a type=ARP payload: opcode=REQUEST, sender=fe:15:b0:0d:7c:9a/10.0.0.10, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=16:34:af:1e:71:4f type=ARP payload: opcode=REQUEST, sender=16:34:af:1e:71:4f/10.0.0.11, target=00:00:00:00:00:00/10.0.0.1

@@ -1,0 +1,20 @@
+DEBUG: Network interface has Ethernet address 02:00:00:3b:ab:7b and IP address 20.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:2b:86:48 and IP address 10.0.0.1
+DEBUG: adding route 20.0.0.0/8 => (direct) on interface 0
+DEBUG: adding route 10.0.0.0/8 => (direct) on interface 1
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=0a:59:12:04:67:6e type=ARP payload: opcode=REQUEST, sender=0a:59:12:04:67:6e/10.0.0.2, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\x89\..."
+DEBUG: dst=02:00:00:3b:ab:7b src=ca:fc:8a:38:29:7e type=ARP payload: opcode=REPLY, sender=ca:fc:8a:38:29:7e/20.0.0.2, target=02:00:00:3b:ab:7b/20.0.0.1
+DEBUG: dst=02:00:00:3b:ab:7b src=ca:fc:8a:38:29:7e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=20.0.0.2 dst=10.0.0.2 payload="\x00P\x8d\x8d\x00\x00\x00\x89\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\x8a\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=140 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\x8a\..."
+DEBUG: dst=02:00:00:3b:ab:7b src=ca:fc:8a:38:29:7e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=20.0.0.2 dst=10.0.0.2 payload="\x00P\x8d\x8d\x00\x00\x00\x8a\..."
+DEBUG: dst=02:00:00:3b:ab:7b src=ca:fc:8a:38:29:7e type=IPv4 payload: IPv4 len=143 proto=6 ttl=128 src=20.0.0.2 dst=10.0.0.2 payload="\x00P\x8d\x8d\x00\x00\x00\x8a\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=0a:59:12:04:67:6e type=ARP payload: opcode=REQUEST, sender=0a:59:12:04:67:6e/10.0.0.2, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=0a:59:12:04:67:6e type=ARP payload: opcode=REQUEST, sender=0a:59:12:04:67:6e/10.0.0.2, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=02:00:00:2b:86:48 src=0a:59:12:04:67:6e type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.2 dst=20.0.0.2 payload="\x8d\x8d\x00P\x00\x00\x00\xee\..."

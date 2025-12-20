@@ -1,0 +1,4 @@
+DEBUG: Network interface has Ethernet address 02:00:00:d8:61:93 and IP address 20.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:38:20:63 and IP address 10.0.0.1
+DEBUG: adding route 20.0.0.0/8 => (direct) on interface 0
+DEBUG: adding route 10.0.0.0/8 => (direct) on interface 1

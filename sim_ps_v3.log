@@ -1,0 +1,13 @@
+DEBUG: Network interface has Ethernet address ca:fc:8a:38:29:7e and IP address 20.0.0.2
+PS: Listening for next worker...
+DEBUG: minnow listening for incoming connection...
+DEBUG: Initiating physical tunnel to 127.0.0.1:9051.
+DEBUG: minnow new connection from 10.0.0.2:36237.
+PS: Worker connected. Waiting for gradients...
+PS: Received Gradients: -0.666654 0.671443 0.118192 -0.349119 0.514222 -0.125149 0.794153 -0.489165 -0.8033 -0.554832 
+PS: Weights Updated.
+PS: Sent updated weights.
+Warning: unclean shutdown of TCPMinnowSocket
+Exception in TCPConnection runner thread: shutdown: Bad file descriptor
+terminate called after throwing an instance of 'std::exception'
+  what():  std::exception

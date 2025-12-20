@@ -1,0 +1,22 @@
+DEBUG: Network interface has Ethernet address 02:00:00:76:5c:a8 and IP address 10.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:30:31:2d and IP address 10.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:89:2d:90 and IP address 10.0.0.1
+DEBUG: Network interface has Ethernet address 02:00:00:dd:4a:c3 and IP address 10.0.0.1
+DEBUG: adding route 10.0.0.10/32 => (direct) on interface 0
+DEBUG: adding route 10.0.0.12/32 => (direct) on interface 1
+DEBUG: adding route 10.0.0.11/32 => (direct) on interface 2
+DEBUG: adding route 10.0.0.13/32 => (direct) on interface 3
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=96:dc:a9:8e:fe:85 type=ARP payload: opcode=REQUEST, sender=96:dc:a9:8e:fe:85/10.0.0.12, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=02:00:00:30:31:2d src=96:dc:a9:8e:fe:85 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.12 dst=10.0.0.11 payload="\xb9J\x00P\x00\x00\x00\x89\x00\..."
+DEBUG: dst=02:00:00:30:31:2d src=96:dc:a9:8e:fe:85 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.12 dst=10.0.0.11 payload="\xb9J\x00P\x00\x00\x00\x89\x00\..."
+DEBUG: dst=02:00:00:30:31:2d src=96:dc:a9:8e:fe:85 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.12 dst=10.0.0.11 payload="\xb9J\x00P\x00\x00\x00\x89\x00\..."
+DEBUG: dst=ff:ff:ff:ff:ff:ff src=66:bf:bc:be:82:89 type=ARP payload: opcode=REQUEST, sender=66:bf:bc:be:82:89/10.0.0.13, target=00:00:00:00:00:00/10.0.0.1
+DEBUG: dst=02:00:00:dd:4a:c3 src=66:bf:bc:be:82:89 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.13 dst=10.0.0.10 payload="\xabS\x00P\x00\x00\x00\x89\x00\..."
+DEBUG: dst=02:00:00:76:5c:a8 src=ca:01:4f:14:94:f7 type=ARP payload: opcode=REPLY, sender=ca:01:4f:14:94:f7/10.0.0.10, target=02:00:00:76:5c:a8/10.0.0.1
+DEBUG: dst=02:00:00:76:5c:a8 src=ca:01:4f:14:94:f7 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.10 dst=10.0.0.13 payload="\x00P\xabS\x00\x00\x00\x89\x00\..."
+DEBUG: dst=02:00:00:dd:4a:c3 src=66:bf:bc:be:82:89 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.13 dst=10.0.0.10 payload="\xabS\x00P\x00\x00\x00\x8a\x00\..."
+DEBUG: dst=02:00:00:dd:4a:c3 src=66:bf:bc:be:82:89 type=IPv4 payload: IPv4 len=50 proto=6 ttl=128 src=10.0.0.13 dst=10.0.0.10 payload="\xabS\x00P\x00\x00\x00\x8a\x00\..."
+DEBUG: dst=02:00:00:76:5c:a8 src=ca:01:4f:14:94:f7 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.10 dst=10.0.0.13 payload="\x00P\xabS\x00\x00\x00\x8a\x00\..."
+DEBUG: dst=02:00:00:76:5c:a8 src=ca:01:4f:14:94:f7 type=IPv4 payload: IPv4 len=69 proto=6 ttl=128 src=10.0.0.10 dst=10.0.0.13 payload="\x00P\xabS\x00\x00\x00\x8a\x00\..."
+DEBUG: dst=02:00:00:dd:4a:c3 src=66:bf:bc:be:82:89 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.13 dst=10.0.0.10 payload="\xabS\x00P\x00\x00\x00\x94\x00\..."
+DEBUG: dst=02:00:00:dd:4a:c3 src=66:bf:bc:be:82:89 type=IPv4 payload: IPv4 len=40 proto=6 ttl=128 src=10.0.0.13 dst=10.0.0.10 payload="\xabS\x00P\x00\x00\x00\x94\x00\..."

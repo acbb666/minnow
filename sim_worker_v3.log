@@ -1,0 +1,9 @@
+DEBUG: Network interface has Ethernet address 0a:59:12:04:67:6e and IP address 10.0.0.2
+DEBUG: Initiating physical tunnel to 127.0.0.1:9081.
+DEBUG: Connecting from 10.0.0.2:36237...
+DEBUG: minnow connecting to 20.0.0.2:80...
+DEBUG: minnow successfully connected to 20.0.0.2:80.
+Worker: Computing gradients...
+Worker: Sent Gradients.
+Worker: Received Updated Weights: 0.106667 0.0932856 0.0988181 0.103491 0.0948578 0.101251 0.0920585 0.104892 0.108033 0.105548 
+DEBUG: minnow waiting for clean shutdown... DEBUG: minnow outbound stream to 20.0.0.2:80 finished (0 seqnos still in flight).
