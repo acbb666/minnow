@@ -1,6 +1,6 @@
 #include "address.hh"
 #include "debug.hh"
-#include "socket.hh"
+#include "tcp_minnow_socket.hh"
 
 #include <cstdlib>
 #include <iostream>
@@ -13,7 +13,7 @@ namespace {
 void get_URL( const string& host, const string& path )
 {
   debug( "Function called: get_URL( \"{}\", \"{}\" )", host, path );
-  TCPSocket socket;
+  CS144TCPSocket socket;
   socket.connect( Address { host, "http" } );
 
   const string request = "GET " + path + " HTTP/1.1\r\n" + "Host: " + host + "\r\nConnection: close\r\n\r\n";
@@ -24,6 +24,7 @@ void get_URL( const string& host, const string& path )
     socket.read( buffer );
     cout << buffer;
   }
+  socket.wait_until_closed();
 }
 } // namespace
 
